@@ -163,7 +163,7 @@ I enjoy sharing technical knowledge, contributing to developer communities and e
 ## 📫 Let's Connect
 
 - **Portfolio:** [gilberto-guzman.com](https://gilberto-guzman.com/)
-- **LinkedIn:** [linkedin.com/in/gilberto-guzman](https://linkedin.com/in/gilberto-guzman)
+- **LinkedIn:** [linkedin.com/in/gilberto-guzman](https://linkedin.com/in/jose-gilberto-guzman-gutierrez)
 - **GitHub:** [@jose-gilberto-guzman-gutierrez](https://github.com/jose-gilberto-guzman-gutierrez)
 - **Email:** josegilbertoguzmangutierrez@gmail.com
 
